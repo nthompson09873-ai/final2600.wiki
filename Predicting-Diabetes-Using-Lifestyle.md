@@ -1,9 +1,9 @@
 # Predicting Diabetes Using Health Indicators
 
 ## Introduction(change header)
-Diabetes is a serious public health concern affecting millions of individuals across a wide range of backgrounds. Identifying the factors associated with diabetes can improve our understanding of the condition while also increasing public awarness of the contrubiting factors that may lead to increaded risk.
+Diabetes is a serious public health concern affecting approximately fourteen percent of US adults across a wide range of backgrounds. Identifying the factors associated with diabetes can improve our understanding of the condition while also increasing public awareness of the contributing factors that may lead to increased risk.
 
-Our goal during this project was to investigate the relationship between diabetes and a variety of lifestyle choices. Using the [CDC Diabetes Health Indicators dataset](https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators.), we applied three supervised learing models to predict whether an individual has diabetes, regardless of a formal diagnosis. These models being Logistic Regression, Random Forest, and Gradient Boosting. 
+Our goal during this project was to investigate the relationship between diabetes and a variety of lifestyle choices. Using the [CDC Diabetes Health Indicators dataset](https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators.), we applied three supervised learning models to predict whether an individual has diabetes, regardless of a formal diagnosis. The three modelling techniques were Logistic Regression, Random Forests, and Gradient Boosting. 
 
 ## Table of Contents
 - [Dataset and Preprocessing](https://github.com/nthompson09873-ai/final2600/wiki/Dataset-and-Preprocessing)
