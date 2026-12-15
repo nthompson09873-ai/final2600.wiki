@@ -6,6 +6,9 @@
 -[Results and Evaluation](https://github.com/nthompson09873-ai/final2600)
 
 -[Discussion and Future Research](https://github.com/nthompson09873-ai/final2600)
+- First objective
+- Second objective
+- Third objective
 
 ## Project Repository
 
