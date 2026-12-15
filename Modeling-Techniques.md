@@ -1,9 +1,7 @@
 # Modeling Techniques
 
-For this project, we used three supervised machine-learning models those being Logistic Regression, Random Forest, and Gradient Boosting to determine an indivuduals how a indivudal's lifestyle choices and affect their diabetes status. Since our target variable, Diabetes_binary, only contains two possible outcomes (0 and 1), we decied to take a classification approch to our problem.
+For this project, we used modelling techniques Logistic Regression, Random Forests, and Gradient Boosting to determine how an individual's lifestyle choices affect their risk of diabetes. Since our target variable, Diabetes_binary, has only two possible outcomes (0 and 1), this constitutes a classification problem wherein our models used feature values to predict scores converted into categorical predictions by our choice of threshold.
 
-- Since Logistic Regression is specifically designed to be a classification model, it was our first response to determining how each change relates to the outcome of diabetes_binary. Using this specific model allowed us to make use of the 21 predictor varible avalibe while also being the simplest ways we could approach this problem.
+- Logistic regression was our first response to determining how each change relates to the outcome of diabetes_binary. Using this specific model allowed us to make use of the 21 predictor variable available while also being the simplest way we could approach this problem.
 
-- Next up we have Random Forests
-
-- Graident Boosting
+- Because biological systems involve a lot of non-linear effects and interactions that regression cannot readily account for, we chose tree-based methods for our second and third methods. The second model was a Random Forest, and the third used Gradient Boosting. Although GBMs tend to achieve better results than random forests with proper tuning, we still included the latter because they are less likely to over-fit and perform well even without ideal hyper-parameter choices.
