@@ -1,1 +1,1 @@
-Welcome to the final2600 wiki!
+Welcome to the group 7 final2600 wiki!
