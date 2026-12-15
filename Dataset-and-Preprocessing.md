@@ -1,1 +1,1 @@
-beta 1
+Beta 1
