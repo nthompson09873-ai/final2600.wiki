@@ -8,4 +8,4 @@ The other metrics we considered were the false positive and negative rates. Sinc
 Aiming for a false negative rate between 0.1 and 0.2, we chose a decision threshold of 0.10 at which to compare the confusion tables of our models. The confusion tables for our three models and a baseline are shown below:
 <img width="940" height="887" alt="confusion_tables" src="https://github.com/user-attachments/assets/0c0c3785-da4d-4049-a400-7974ff831797" />
 
-It is apparent that all three models out-performed the baseline of always predicting that an individual did not have diabetes.
+It is apparent that all three models out-performed the baseline of always predicting that an individual did not have diabetes. At this threshold the random forest had the lowest FNR but the highest FPR of the three. Rather than 0.1 being an optimal threshold, it serves merely as a point of comparison, with the lower log loss of the GBM remaining the more important metric.
