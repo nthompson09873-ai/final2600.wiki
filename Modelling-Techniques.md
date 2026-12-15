@@ -1,4 +1,4 @@
-# Modeling Techniques
+# Modelling Techniques
 
 For this project, we used modelling techniques Logistic Regression, Random Forests, and Gradient Boosting to determine how an individual's lifestyle choices affect their risk of diabetes. Since our target variable, Diabetes_binary, has only two possible outcomes (0 and 1), this constitutes a classification problem wherein our models used feature values to predict scores converted into categorical predictions by our choice of threshold.
 
