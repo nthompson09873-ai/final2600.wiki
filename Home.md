@@ -1,11 +1,11 @@
 ## Table of Contents
-[Dataset and Preprocessing]
+-[Dataset and Preprocessing](https://github.com/nthompson09873-ai/final2600)
 
-[Modeling Techniques]
+-[Modeling Techniques](https://github.com/nthompson09873-ai/final2600)
 
-[Results and Evaluation]
+-[Results and Evaluation](https://github.com/nthompson09873-ai/final2600)
 
-[Discussion and Future Research]
+-[Discussion and Future Research](https://github.com/nthompson09873-ai/final2600)
 
 ## Project Repository
 
